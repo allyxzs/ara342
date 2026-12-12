@@ -1,0 +1,2 @@
+# Linguagem principal do repositório: Erlang.
+*.erl linguist-detectable=true linguist-language=Erlang
