@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Erlang
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y erlang-nox
+      - name: Testes
+        run: |
+          chmod +x bin/ara342
+          make test
+      - name: Build
+        run: make build
+      - name: Versão e demo
+        run: |
+          ./bin/ara342 --version
+          ./bin/ara342 demo
+      - name: Gráfico versionado confere com o gerador
+        run: |
+          escript tools/gerar_svg.escript
+          git diff --exit-code assets/grafico.svg
