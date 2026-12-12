@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" rx="48" fill="#0d1117"/>
+  <rect x="10" y="10" width="340" height="340" rx="42" fill="none" stroke="#58a6ff" stroke-width="3"/>
+  <path d="M60 210 C 110 210, 130 90, 180 90 C 230 90, 250 210, 300 210" fill="none" stroke="#58a6ff" stroke-width="4"/>
+  <line x1="60" y1="210" x2="300" y2="210" stroke="#8b949e" stroke-width="2"/>
+  <circle cx="120" cy="248" r="7" fill="#3fb950"/>
+  <circle cx="160" cy="262" r="7" fill="#3fb950"/>
+  <circle cx="200" cy="248" r="7" fill="#3fb950"/>
+  <circle cx="180" cy="240" r="7" fill="#e6edf3"/>
+  <circle cx="140" cy="232" r="7" fill="#e6edf3"/>
+  <circle cx="220" cy="232" r="7 fill="#e6edf3"/>
+  <text x="180" y="322" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 342</text>
+</svg>
