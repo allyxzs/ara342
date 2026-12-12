@@ -1,0 +1,11 @@
+#!/bin/sh
+# Lançador do ARA 342 — Processos Estocásticos em Erlang.
+# Usa o escript apontado pela variável ESCRIPT, ou "escript" do PATH.
+ESCRIPT_BIN="${ESCRIPT:-escript}"
+if ! command -v "$ESCRIPT_BIN" >/dev/null 2>&1; then
+  echo "Erro: escript não encontrado (procurei por \"$ESCRIPT_BIN\")." >&2
+  echo "Instale o Erlang (ex.: sudo apt install erlang-nox) ou aponte a variável ESCRIPT para ele." >&2
+  exit 1
+fi
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec "$ESCRIPT_BIN" "$DIR/src/main.escript" "$@"
