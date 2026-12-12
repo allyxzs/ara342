@@ -8,6 +8,6 @@
   <circle cx="200" cy="248" r="7" fill="#3fb950"/>
   <circle cx="180" cy="240" r="7" fill="#e6edf3"/>
   <circle cx="140" cy="232" r="7" fill="#e6edf3"/>
-  <circle cx="220" cy="232" r="7 fill="#e6edf3"/>
+  <circle cx="220" cy="232" r="7" fill="#e6edf3"/>
   <text x="180" y="322" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 342</text>
 </svg>
