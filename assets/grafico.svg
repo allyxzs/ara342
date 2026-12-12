@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+  <rect width="760" height="400" fill="#0d1117"/>
+  <text x="380" y="42" fill="#e6edf3" font-family="monospace" font-size="21" text-anchor="middle">Distribuições estacionárias</text>
+  <text x="190" y="78" fill="#8b949e" font-family="monospace" font-size="15" text-anchor="middle">clima: sol, nublado, chuva</text>
+  <text x="570" y="78" fill="#8b949e" font-family="monospace" font-size="15" text-anchor="middle">Ehrenfest (4 bolas): binomial</text>
+  <rect x="70" y="129.1" width="56" height="200.9" fill="#58a6ff"/>
+  <text x="98" y="121.1" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.4565</text>
+  <text x="98" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">sol</text>
+  <rect x="150" y="205.7" width="56" height="124.3" fill="#58a6ff"/>
+  <text x="178" y="197.7" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.2826</text>
+  <text x="178" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">nublado</text>
+  <rect x="230" y="215.2" width="56" height="114.8" fill="#58a6ff"/>
+  <text x="258" y="207.2" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.2609</text>
+  <text x="258" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">chuva</text>
+  <rect x="430" y="302.5" width="56" height="27.5" fill="#3fb950"/>
+  <text x="458" y="294.5" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.0625</text>
+  <text x="458" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0</text>
+  <rect x="510" y="220.0" width="56" height="110.0" fill="#3fb950"/>
+  <text x="538" y="212.0" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.2500</text>
+  <text x="538" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">1</text>
+  <rect x="590" y="165.0" width="56" height="165.0" fill="#3fb950"/>
+  <text x="618" y="157.0" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.3750</text>
+  <text x="618" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">2</text>
+  <rect x="670" y="220.0" width="56" height="110.0" fill="#3fb950"/>
+  <text x="698" y="212.0" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.2500</text>
+  <text x="698" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">3</text>
+  <rect x="750" y="302.5" width="56" height="27.5" fill="#3fb950"/>
+  <text x="778" y="294.5" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">0.0625</text>
+  <text x="778" y="352" fill="#e6edf3" font-family="monospace" font-size="14" text-anchor="middle">4</text>
+  <line x1="50" y1="330" x2="710" y2="330" stroke="#8b949e" stroke-width="1"/>
+  <text x="380" y="382" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">ARA 342 — Processos Estocásticos em Erlang</text>
+</svg>
